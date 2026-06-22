@@ -1,4 +1,3 @@
-   
 import subprocess
 from pathlib import Path
 import os
@@ -45,62 +44,62 @@ def run(cmd):
     )
 
 # ==================================================
+# ETAPA 1 - COLMAP
+# ==================================================
+
+
+# ==================================================
 # ETAPA 2 - OPENMVS
 # ==================================================
 
 def run_openmvs():
 
-    undistorted_dir = COLMAP_DIR / "undistorted"
-    images_dir = undistorted_dir / "images"
-
+    dense_dir = COLMAP_DIR / "dense"
+    images_dir = dense_dir / "images"
 
     print("\n[5/5] OpenMVS - Interface COLMAP")
-
-
     run(
         f'"{INTERFACE_COLMAP}" '
-        f'-i "{undistorted_dir}" '
-        f'--image-folder "{images_dir}"'
+        f'-i "{dense_dir}" '
+        f'-o "{OPENMVS_DIR / "scene.mvs"}" '
+        f'--image-folder "{images_dir}" '
+        f'-w "{OPENMVS_DIR}"'          # <-- working folder explícito
     )
 
     print("\nOpenMVS - Dense Point Cloud")
     run(
         f'"{DENSIFY_POINT_CLOUD}" '
-        f'-i "{OPENMVS_DIR / "scene.mvs"}" '         # -i explícito
-        f'-o "{OPENMVS_DIR / "scene_dense.mvs"}" '   # -o explícito
-        f'-w "{PROJECT_DIR / ""}"'  
+        f'"{OPENMVS_DIR / "scene.mvs"}" '
+        f'-w "{OPENMVS_DIR}"'          # <-- idem em todos os passos
     )
 
-
-    print("\nOpenMVS - Reconstruct Mesh")
     run(
         f'"{RECONSTRUCT_MESH}" '
-        f'"{OPENMVS_DIR / "scene_dense.mvs"}"'
+        f'"{OPENMVS_DIR / "scene_dense.mvs"}" '
+        f'-o "{OPENMVS_DIR / "scene_dense_mesh.mvs"}" '
+        f'-w "{OPENMVS_DIR}"'
     )
 
-    print("\nOpenMVS - Refine Mesh")
-    run(
-        f'"{REFINE_MESH}" '
-        f'"{OPENMVS_DIR / "scene_dense_mesh.mvs"}"'
-    )
 
-    print("\nOpenMVS - Texture Mesh")
+    print("\n[8/8] OpenMVS - Texture Mesh")
     run(
         f'"{TEXTURE_MESH}" '
-        f'"{OPENMVS_DIR / "scene_dense_mesh_refine.mvs"}"'
+        f'"{OPENMVS_DIR / "scene_dense.mvs"}" '
+        f'--mesh-file "{OPENMVS_DIR / "scene_dense_mesh.ply"}" '
+        f'--export-type obj '   # <-- gera .obj + .mtl + .png
+        f'-w "{OPENMVS_DIR}"'
     )
+
 # ==================================================
 # ETAPA 3 - BLENDER
 # ==================================================
 
 def create_blend():
 
-    obj_file = OPENMVS_DIR / "scene_mesh_refine_texture.obj"
+    obj_file = OPENMVS_DIR / "scene_dense_texture.obj"
 
     if not obj_file.exists():
-        raise RuntimeError(
-            f"OBJ não encontrado:\n{obj_file}"
-        )
+        raise RuntimeError(f"OBJ não encontrado:\n{obj_file}")
 
     blender_script = OUTPUT_DIR / "blender_import.py"
 
@@ -109,22 +108,15 @@ import bpy
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 
-bpy.ops.wm.obj_import(
-    filepath=r"{obj_file}"
-)
+bpy.ops.wm.obj_import(filepath=r"{obj_file}")
 
-bpy.ops.wm.save_as_mainfile(
-    filepath=r"{OUTPUT_DIR / "modelo.blend"}"
-)
+bpy.ops.wm.save_as_mainfile(filepath=r"{OUTPUT_DIR / 'modelo.blend'}")
 ''')
 
-    print("\n[8/8] Criando arquivo Blender")
-
-    run(
-        f'"{BLENDER}" --background '
-        f'--python "{blender_script}"'
-    )
-
+    run(f'"{BLENDER}" --background --python "{blender_script}"')
+# ==================================================
+# MAIN
+# ==================================================
 
 if __name__ == "__main__":
 

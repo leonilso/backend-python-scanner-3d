@@ -136,7 +136,7 @@ async def upload_images(
         if f.startswith("image_") and f.endswith(".jpg")
     ])
 
-    preview = os.path.join(folder, "preview.jpg")
+    preview = os.path.join(BASE_FOLDER, f"preview_{session_id}.jpg")
     create_preview(all_images, preview)
 
     return {
@@ -154,8 +154,7 @@ async def preview(session_id:str):
 
     file = os.path.join(
         BASE_FOLDER,
-        session_id,
-        "preview.jpg"
+        f"preview_{session_id}.jpg"
     )
 
 
