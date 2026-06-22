@@ -106,80 +106,43 @@ async def root():
 
 @app.post("/upload")
 async def upload_images(
-
     session_id: str = Form(None),
-
     files: list[UploadFile] = File(...)
-
 ):
-
-
     if not session_id:
+        session_id = str(uuid.uuid4())
 
-        session_id = str(
-            uuid.uuid4()
-        )
+    folder = os.path.join(BASE_FOLDER, session_id)
+    os.makedirs(folder, exist_ok=True)
 
-
-    folder = os.path.join(
-        BASE_FOLDER,
-        session_id
-    )
-
-
-    os.makedirs(
-        folder,
-        exist_ok=True
-    )
-
+    existing = len([
+        f for f in os.listdir(folder)
+        if f.startswith("image_") and f.endswith(".jpg")
+    ])
 
     saved = []
 
+    for index, file in enumerate(files):
+        path = os.path.join(folder, f"image_{existing + index}.jpg")
 
-    for index,file in enumerate(files):
-
-        path = os.path.join(
-            folder,
-            f"image_{index}.jpg"
-        )
-
-
-        with open(
-            path,
-            "wb"
-        ) as buffer:
-
-            shutil.copyfileobj(
-                file.file,
-                buffer
-            )
-
+        with open(path, "wb") as buffer:
+            shutil.copyfileobj(file.file, buffer)
 
         saved.append(path)
 
+    all_images = sorted([
+        os.path.join(folder, f)
+        for f in os.listdir(folder)
+        if f.startswith("image_") and f.endswith(".jpg")
+    ])
 
-
-    preview = os.path.join(
-        folder,
-        "preview.jpg"
-    )
-
-
-    create_preview(
-        saved,
-        preview
-    )
-
+    preview = os.path.join(folder, "preview.jpg")
+    create_preview(all_images, preview)
 
     return {
-
         "session": session_id,
-
-        "images": len(saved),
-
-        "preview":
-            f"/preview/{session_id}"
-
+        "images": len(all_images),
+        "preview": f"/preview/{session_id}"
     }
 
 
