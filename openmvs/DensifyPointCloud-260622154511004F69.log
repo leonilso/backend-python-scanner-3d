@@ -1,0 +1,569 @@
+15:45:11 [App     ] OpenMVS x64 v2.4.0
+15:45:11 [App     ] Build date: Jan 20 2026, 00:13:37
+15:45:11 [App     ] CPU: AMD Ryzen 5 PRO 4650GE with Radeon Graphics (12 cores)
+15:45:11 [App     ] RAM: 15.38GB Physical Memory 128.00TB Virtual Memory
+15:45:11 [App     ] OS: Windows 11+ x64
+15:45:11 [App     ] Disk: 31.04GB (237.53GB) space
+15:45:11 [App     ] SSE & AVX compatible CPU & OS detected
+15:45:11 [App     ] Command line: DensifyPointCloud C:\Users\leonilso.wrublak\Documents\scanner-3d\backend-python\openmvs\scene.mvs -w C:\Users\leonilso.wrublak\Documents\scanner-3d\backend-python\openmvs
+15:45:11 [Scene   ] Camera model loaded: platform 0; camera  0; f 0.788x0.788; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 1; camera  0; f 0.783x0.783; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 2; camera  0; f 0.790x0.790; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 3; camera  0; f 0.797x0.797; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 4; camera  0; f 0.786x0.786; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 5; camera  0; f 0.798x0.798; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 6; camera  0; f 0.794x0.794; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 7; camera  0; f 0.786x0.786; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 8; camera  0; f 0.798x0.798; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 9; camera  0; f 0.797x0.797; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 10; camera  0; f 0.780x0.780; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 11; camera  0; f 0.768x0.768; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 12; camera  0; f 0.793x0.793; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 13; camera  0; f 0.776x0.776; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 14; camera  0; f 0.792x0.792; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 15; camera  0; f 0.771x0.771; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 16; camera  0; f 0.774x0.774; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 17; camera  0; f 0.772x0.772; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 18; camera  0; f 0.777x0.777; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 19; camera  0; f 0.769x0.769; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 20; camera  0; f 0.773x0.773; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 21; camera  0; f 0.770x0.770; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 22; camera  0; f 0.784x0.784; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 23; camera  0; f 0.779x0.779; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 24; camera  0; f 0.778x0.778; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 25; camera  0; f 0.772x0.772; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 26; camera  0; f 0.779x0.779; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 27; camera  0; f 0.773x0.773; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 28; camera  0; f 0.789x0.789; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 29; camera  0; f 0.774x0.774; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 30; camera  0; f 0.778x0.778; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 31; camera  0; f 0.790x0.790; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 32; camera  0; f 0.803x0.803; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 33; camera  0; f 0.792x0.792; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 34; camera  0; f 0.792x0.792; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 35; camera  0; f 0.814x0.814; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 36; camera  0; f 0.865x0.865; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 37; camera  0; f 0.856x0.856; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 38; camera  0; f 0.844x0.844; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 39; camera  0; f 0.852x0.852; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 40; camera  0; f 0.787x0.787; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 41; camera  0; f 0.857x0.857; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 42; camera  0; f 0.843x0.843; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 43; camera  0; f 0.847x0.847; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 44; camera  0; f 0.848x0.848; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 45; camera  0; f 0.808x0.808; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 46; camera  0; f 0.845x0.845; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 47; camera  0; f 0.829x0.829; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 48; camera  0; f 0.857x0.857; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 49; camera  0; f 0.831x0.831; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 50; camera  0; f 0.843x0.843; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 51; camera  0; f 0.800x0.800; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 52; camera  0; f 0.839x0.839; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 53; camera  0; f 0.843x0.843; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 54; camera  0; f 0.844x0.844; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 55; camera  0; f 0.824x0.824; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 56; camera  0; f 0.798x0.798; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 57; camera  0; f 0.850x0.850; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 58; camera  0; f 0.811x0.811; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 59; camera  0; f 0.784x0.784; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 60; camera  0; f 0.799x0.799; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 61; camera  0; f 0.803x0.803; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 62; camera  0; f 0.787x0.787; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 63; camera  0; f 0.793x0.793; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 64; camera  0; f 0.803x0.803; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 65; camera  0; f 0.796x0.796; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 66; camera  0; f 0.786x0.786; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 67; camera  0; f 0.792x0.792; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 68; camera  0; f 0.816x0.816; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 69; camera  0; f 0.821x0.821; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 70; camera  0; f 0.819x0.819; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 71; camera  0; f 0.806x0.806; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 72; camera  0; f 0.808x0.808; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 73; camera  0; f 0.796x0.796; poses 1
+15:45:11 [Scene   ] Camera model loaded: platform 74; camera  0; f 0.794x0.794; poses 1
+15:45:11 [Scene   ] Scene loaded in interface format from 'scene.mvs' (153ms):
+	75 images (75 calibrated) with a total of 328.38 MPixels (4.38 MPixels/image)
+	11581 points, 0 vertices, 0 faces
+15:45:11 [Scene   ] ROI estimated with position (-0.425905,2.850914,3.019101) and extent (0.645565,1.558490,1.774871): scale 1.100000, up axis -1
+15:45:11 [PointCld] Point-cloud composed of 11581 points with:
+ - points info:
+	11486 points inside ROI (99.18%)
+	 inside ROI track length: 2 min / 6.01793 mean (6.0714 std) / 68 max
+	outside ROI track length: 2 min / 2.04211 mean (0.200829 std) / 3 max
+ - visibility info (69316 views - 5.99 views/point):
+	        0 points with 1- views (0.00%)
+	     1125 points with 2  views (9.71%)
+	     3890 points with 3  views (33.59%)
+	     6566 points with 4+ views (56.70%)
+	2 min / 5.98532 mean (6.0571 std) / 68 max
+15:45:12 [ScnDense] Preparing images for dense reconstruction completed: 75 images (684ms)
+15:45:12 [ScnDense] Select neighbor views by weighting inside ROI points with 0.70
+15:45:12 [ScnDense] Selecting images for dense reconstruction completed: 75 images (28ms)
+15:45:12 [ScnDense] Reference image   7 paired with 5 views
+15:45:12 [ScnDense] Reference image   0 paired with 5 views
+15:45:14 [ScnDense] Depth-map for image   8 estimated using  5 images: 916x1222 (2s816ms)
+15:45:15 [ScnDense] Reference image  14 paired with 5 views
+15:45:18 [ScnDense] Depth-map for image   1 estimated using  5 images: 932x1243 (3s63ms)
+15:45:18 [ScnDense] Reference image  21 paired with 5 views
+15:45:20 [ScnDense] Depth-map for image  15 estimated using  5 images: 950x1267 (2s750ms)
+15:45:20 [ScnDense] Reference image  27 paired with 5 views
+15:45:24 [ScnDense] Depth-map for image  22 estimated using  5 images: 945x1260 (3s110ms)
+15:45:24 [ScnDense] Reference image  33 paired with 5 views
+15:45:26 [ScnDense] Depth-map for image  28 estimated using  5 images: 946x1262 (2s760ms)
+15:45:26 [ScnDense] Reference image  39 paired with 5 views
+15:45:29 [ScnDense] Depth-map for image  34 estimated using  5 images: 926x1235 (2s864ms)
+15:45:29 [ScnDense] Reference image  45 paired with 5 views
+15:45:32 [ScnDense] Depth-map for image  40 estimated using  5 images: 924x1232 (2s504ms)
+15:45:32 [ScnDense] Reference image  51 paired with 5 views
+15:45:34 [ScnDense] Depth-map for image  46 estimated using  5 images: 900x1200 (2s596ms)
+15:45:34 [ScnDense] Reference image  57 paired with 5 views
+15:45:37 [ScnDense] Depth-map for image  52 estimated using  5 images: 911x1214 (2s377ms)
+15:45:37 [ScnDense] Reference image  63 paired with 5 views
+15:45:40 [ScnDense] Depth-map for image  58 estimated using  5 images: 908x1210 (2s767ms)
+15:45:40 [ScnDense] Reference image  69 paired with 5 views
+15:45:42 [ScnDense] Depth-map for image  64 estimated using  5 images: 917x1222 (2s841ms)
+15:45:43 [ScnDense] Reference image  15 paired with 5 views
+15:45:45 [ScnDense] Depth-map for image  70 estimated using  5 images: 921x1227 (2s687ms)
+15:45:45 [ScnDense] Reference image  70 paired with 5 views
+15:45:48 [ScnDense] Depth-map for image  16 estimated using  5 images: 928x1238 (3s76ms)
+15:45:48 [ScnDense] Reference image  52 paired with 5 views
+15:45:51 [ScnDense] Depth-map for image  71 estimated using  5 images: 924x1231 (2s630ms)
+15:45:51 [ScnDense] Reference image  22 paired with 5 views
+15:45:53 [ScnDense] Depth-map for image  53 estimated using  5 images: 904x1205 (2s409ms)
+15:45:53 [ScnDense] Reference image  64 paired with 5 views
+15:45:56 [ScnDense] Depth-map for image  23 estimated using  5 images: 946x1261 (2s825ms)
+15:45:56 [ScnDense] Reference image  58 paired with 5 views
+15:45:59 [ScnDense] Depth-map for image  65 estimated using  5 images: 930x1239 (2s831ms)
+15:45:59 [ScnDense] Reference image   8 paired with 5 views
+15:46:02 [ScnDense] Depth-map for image  59 estimated using  5 images: 925x1233 (2s543ms)
+15:46:02 [ScnDense] Reference image  46 paired with 5 views
+15:46:04 [ScnDense] Depth-map for image   9 estimated using  5 images: 930x1240 (2s722ms)
+15:46:05 [ScnDense] Reference image   1 paired with 5 views
+15:46:07 [ScnDense] Depth-map for image  47 estimated using  5 images: 902x1202 (2s402ms)
+15:46:07 [ScnDense] Reference image  28 paired with 5 views
+15:46:09 [ScnDense] Depth-map for image   2 estimated using  5 images: 926x1235 (2s645ms)
+15:46:10 [ScnDense] Reference image  34 paired with 5 views
+15:46:12 [ScnDense] Depth-map for image  29 estimated using  5 images: 931x1241 (2s513ms)
+15:46:12 [ScnDense] Reference image  40 paired with 5 views
+15:46:15 [ScnDense] Depth-map for image  35 estimated using  5 images: 939x1252 (2s663ms)
+15:46:15 [ScnDense] Reference image  16 paired with 5 views
+15:46:17 [ScnDense] Depth-map for image  41 estimated using  5 images: 896x1195 (2s378ms)
+15:46:17 [ScnDense] Reference image  71 paired with 5 views
+15:46:20 [ScnDense] Depth-map for image  17 estimated using  5 images: 958x1277 (2s725ms)
+15:46:20 [ScnDense] Reference image  53 paired with 5 views
+15:46:23 [ScnDense] Depth-map for image  72 estimated using  5 images: 932x1243 (2s653ms)
+15:46:23 [ScnDense] Reference image  59 paired with 5 views
+15:46:25 [ScnDense] Depth-map for image  54 estimated using  5 images: 907x1209 (2s352ms)
+15:46:25 [ScnDense] Reference image  23 paired with 5 views
+15:46:28 [ScnDense] Depth-map for image  60 estimated using  5 images: 922x1229 (2s583ms)
+15:46:28 [ScnDense] Reference image  65 paired with 5 views
+15:46:30 [ScnDense] Depth-map for image  24 estimated using  5 images: 943x1257 (2s753ms)
+15:46:30 [ScnDense] Reference image   2 paired with 5 views
+15:46:33 [ScnDense] Depth-map for image  66 estimated using  5 images: 929x1238 (2s452ms)
+15:46:33 [ScnDense] Reference image  35 paired with 5 views
+15:46:35 [ScnDense] Depth-map for image   3 estimated using  5 images: 938x1250 (2s640ms)
+15:46:36 [ScnDense] Reference image  47 paired with 5 views
+15:46:38 [ScnDense] Depth-map for image  36 estimated using  5 images: 940x1254 (2s715ms)
+15:46:38 [ScnDense] Reference image   9 paired with 5 views
+15:46:41 [ScnDense] Depth-map for image  48 estimated using  5 images: 906x1208 (2s515ms)
+15:46:41 [ScnDense] Reference image  41 paired with 5 views
+15:46:44 [ScnDense] Depth-map for image  10 estimated using  5 images: 931x1241 (2s951ms)
+15:46:44 [ScnDense] Reference image  29 paired with 5 views
+15:46:46 [ScnDense] Depth-map for image  42 estimated using  5 images: 898x1197 (2s671ms)
+15:46:47 [ScnDense] Reference image  17 paired with 5 views
+15:46:49 [ScnDense] Depth-map for image  30 estimated using  5 images: 942x1255 (2s520ms)
+15:46:49 [ScnDense] Reference image  54 paired with 5 views
+15:46:52 [ScnDense] Depth-map for image  18 estimated using  5 images: 946x1261 (2s926ms)
+15:46:52 [ScnDense] Reference image  66 paired with 5 views
+15:46:54 [ScnDense] Depth-map for image  55 estimated using  5 images: 915x1219 (2s433ms)
+15:46:54 [ScnDense] Reference image  24 paired with 5 views
+15:46:57 [ScnDense] Depth-map for image  67 estimated using  5 images: 905x1207 (2s836ms)
+15:46:57 [ScnDense] Reference image  10 paired with 5 views
+15:47:00 [ScnDense] Depth-map for image  25 estimated using  5 images: 945x1260 (2s672ms)
+15:47:00 [ScnDense] Reference image  60 paired with 5 views
+15:47:02 [ScnDense] Depth-map for image  11 estimated using  5 images: 932x1243 (2s483ms)
+15:47:03 [ScnDense] Reference image  36 paired with 5 views
+15:47:05 [ScnDense] Depth-map for image  61 estimated using  5 images: 944x1258 (2s767ms)
+15:47:05 [ScnDense] Reference image  72 paired with 5 views
+15:47:08 [ScnDense] Depth-map for image  37 estimated using  5 images: 921x1228 (2s845ms)
+15:47:08 [ScnDense] Reference image  42 paired with 5 views
+15:47:11 [ScnDense] Depth-map for image  73 estimated using  5 images: 944x1259 (2s579ms)
+15:47:11 [ScnDense] Reference image   3 paired with 5 views
+15:47:13 [ScnDense] Depth-map for image  43 estimated using  5 images: 951x1268 (2s452ms)
+15:47:13 [ScnDense] Reference image  18 paired with 5 views
+15:47:16 [ScnDense] Depth-map for image   4 estimated using  5 images: 942x1256 (2s962ms)
+15:47:16 [ScnDense] Reference image  48 paired with 5 views
+15:47:19 [ScnDense] Depth-map for image  19 estimated using  5 images: 950x1266 (2s543ms)
+15:47:19 [ScnDense] Reference image  30 paired with 5 views
+15:47:21 [ScnDense] Depth-map for image  49 estimated using  5 images: 903x1204 (2s532ms)
+15:47:21 [ScnDense] Reference image  55 paired with 5 views
+15:47:24 [ScnDense] Depth-map for image  31 estimated using  5 images: 934x1246 (2s560ms)
+15:47:24 [ScnDense] Reference image  67 paired with 5 views
+15:47:27 [ScnDense] Depth-map for image  56 estimated using  5 images: 921x1227 (2s597ms)
+15:47:27 [ScnDense] Reference image  37 paired with 5 views
+15:47:29 [ScnDense] Depth-map for image  68 estimated using  5 images: 916x1221 (2s664ms)
+15:47:29 [ScnDense] Reference image  25 paired with 5 views
+15:47:32 [ScnDense] Depth-map for image  38 estimated using  5 images: 897x1196 (2s396ms)
+15:47:32 [ScnDense] Reference image  73 paired with 5 views
+15:47:34 [ScnDense] Depth-map for image  26 estimated using  5 images: 936x1248 (2s644ms)
+15:47:34 [ScnDense] Reference image  43 paired with 5 views
+15:47:37 [ScnDense] Depth-map for image  74 estimated using  5 images: 949x1265 (2s727ms)
+15:47:37 [ScnDense] Reference image  11 paired with 5 views
+15:47:40 [ScnDense] Depth-map for image  44 estimated using  5 images: 899x1198 (2s667ms)
+15:47:40 [ScnDense] Reference image   4 paired with 5 views
+15:47:42 [ScnDense] Depth-map for image  12 estimated using  5 images: 938x1251 (2s459ms)
+15:47:42 [ScnDense] Reference image  19 paired with 5 views
+15:47:45 [ScnDense] Depth-map for image   5 estimated using  5 images: 928x1237 (2s529ms)
+15:47:45 [ScnDense] Reference image  61 paired with 5 views
+15:47:47 [ScnDense] Depth-map for image  20 estimated using  5 images: 941x1254 (2s565ms)
+15:47:48 [ScnDense] Reference image  49 paired with 5 views
+15:47:50 [ScnDense] Depth-map for image  62 estimated using  5 images: 917x1222 (2s486ms)
+15:47:50 [ScnDense] Reference image  31 paired with 5 views
+15:47:53 [ScnDense] Depth-map for image  50 estimated using  5 images: 903x1204 (2s841ms)
+15:47:53 [ScnDense] Reference image  56 paired with 5 views
+15:47:55 [ScnDense] Depth-map for image  32 estimated using  5 images: 943x1257 (2s353ms)
+15:47:55 [ScnDense] Reference image  68 paired with 5 views
+15:47:58 [ScnDense] Depth-map for image  57 estimated using  5 images: 937x1249 (2s794ms)
+15:47:58 [ScnDense] Reference image  38 paired with 5 views
+15:48:01 [ScnDense] Depth-map for image  69 estimated using  5 images: 936x1247 (2s533ms)
+15:48:01 [ScnDense] Reference image  44 paired with 5 views
+15:48:03 [ScnDense] Depth-map for image  39 estimated using  5 images: 909x1212 (2s511ms)
+15:48:03 [ScnDense] Reference image  50 paired with 5 views
+15:48:05 [ScnDense] Depth-map for image  45 estimated using  5 images: 891x1188 (2s396ms)
+15:48:06 [ScnDense] Reference image  12 paired with 5 views
+15:48:08 [ScnDense] Depth-map for image  51 estimated using  5 images: 922x1229 (2s647ms)
+15:48:08 [ScnDense] Reference image  74 paired with 5 views
+15:48:11 [ScnDense] Depth-map for image  13 estimated using  5 images: 945x1260 (2s762ms)
+15:48:11 [ScnDense] Reference image  20 paired with 5 views
+15:48:13 [ScnDense] Depth-map for image  75 estimated using  5 images: 931x1241 (2s511ms)
+15:48:14 [ScnDense] Reference image  32 paired with 5 views
+15:48:16 [ScnDense] Depth-map for image  21 estimated using  5 images: 952x1270 (2s993ms)
+15:48:17 [ScnDense] Reference image  26 paired with 5 views
+15:48:19 [ScnDense] Depth-map for image  33 estimated using  5 images: 934x1245 (2s363ms)
+15:48:19 [ScnDense] Reference image   5 paired with 5 views
+15:48:22 [ScnDense] Depth-map for image  27 estimated using  5 images: 944x1259 (2s606ms)
+15:48:22 [ScnDense] Reference image  62 paired with 5 views
+15:48:24 [ScnDense] Depth-map for image   6 estimated using  5 images: 923x1231 (2s436ms)
+15:48:24 [ScnDense] Reference image  13 paired with 5 views
+15:48:26 [ScnDense] Depth-map for image  63 estimated using  5 images: 926x1235 (2s430ms)
+15:48:27 [ScnDense] Reference image   6 paired with 5 views
+15:48:29 [ScnDense] Depth-map for image  14 estimated using  5 images: 939x1252 (2s388ms)
+15:48:31 [ScnDense] Depth-map for image   7 estimated using  5 images: 935x1246 (2s568ms)
+15:48:32 [ScnDense] Reference image   7 paired with 5 views
+15:48:32 [ScnDense] Reference image   0 paired with 5 views
+15:48:32 [ScnDense] Depth-map for image   8 estimated using  5 images: 916x1222 (595ms)
+15:48:32 [ScnDense] Reference image  14 paired with 5 views
+15:48:33 [ScnDense] Depth-map for image   1 estimated using  5 images: 932x1243 (675ms)
+15:48:33 [ScnDense] Reference image  21 paired with 5 views
+15:48:34 [ScnDense] Depth-map for image  15 estimated using  5 images: 950x1267 (688ms)
+15:48:34 [ScnDense] Reference image  27 paired with 5 views
+15:48:34 [ScnDense] Depth-map for image  22 estimated using  5 images: 945x1260 (663ms)
+15:48:34 [ScnDense] Reference image  33 paired with 5 views
+15:48:35 [ScnDense] Depth-map for image  28 estimated using  5 images: 946x1262 (718ms)
+15:48:35 [ScnDense] Reference image  39 paired with 5 views
+15:48:36 [ScnDense] Depth-map for image  34 estimated using  5 images: 926x1235 (701ms)
+15:48:36 [ScnDense] Reference image  45 paired with 5 views
+15:48:36 [ScnDense] Depth-map for image  40 estimated using  5 images: 924x1232 (667ms)
+15:48:37 [ScnDense] Reference image  51 paired with 5 views
+15:48:37 [ScnDense] Depth-map for image  46 estimated using  5 images: 900x1200 (576ms)
+15:48:37 [ScnDense] Reference image  57 paired with 5 views
+15:48:38 [ScnDense] Depth-map for image  52 estimated using  5 images: 911x1214 (671ms)
+15:48:38 [ScnDense] Reference image  63 paired with 5 views
+15:48:38 [ScnDense] Depth-map for image  58 estimated using  5 images: 908x1210 (659ms)
+15:48:39 [ScnDense] Reference image  69 paired with 5 views
+15:48:39 [ScnDense] Depth-map for image  64 estimated using  5 images: 917x1222 (679ms)
+15:48:39 [ScnDense] Reference image  15 paired with 5 views
+15:48:40 [ScnDense] Depth-map for image  70 estimated using  5 images: 921x1227 (623ms)
+15:48:40 [ScnDense] Reference image  70 paired with 5 views
+15:48:41 [ScnDense] Depth-map for image  16 estimated using  5 images: 928x1238 (659ms)
+15:48:41 [ScnDense] Reference image  52 paired with 5 views
+15:48:41 [ScnDense] Depth-map for image  71 estimated using  5 images: 924x1231 (690ms)
+15:48:41 [ScnDense] Reference image  22 paired with 5 views
+15:48:42 [ScnDense] Depth-map for image  53 estimated using  5 images: 904x1205 (673ms)
+15:48:42 [ScnDense] Reference image  64 paired with 5 views
+15:48:43 [ScnDense] Depth-map for image  23 estimated using  5 images: 946x1261 (813ms)
+15:48:43 [ScnDense] Reference image  58 paired with 5 views
+15:48:43 [ScnDense] Depth-map for image  65 estimated using  5 images: 930x1239 (708ms)
+15:48:44 [ScnDense] Reference image   8 paired with 5 views
+15:48:44 [ScnDense] Depth-map for image  59 estimated using  5 images: 925x1233 (639ms)
+15:48:44 [ScnDense] Reference image  46 paired with 5 views
+15:48:45 [ScnDense] Depth-map for image   9 estimated using  5 images: 930x1240 (699ms)
+15:48:45 [ScnDense] Reference image   1 paired with 5 views
+15:48:46 [ScnDense] Depth-map for image  47 estimated using  5 images: 902x1202 (647ms)
+15:48:46 [ScnDense] Reference image  28 paired with 5 views
+15:48:46 [ScnDense] Depth-map for image   2 estimated using  5 images: 926x1235 (716ms)
+15:48:46 [ScnDense] Reference image  34 paired with 5 views
+15:48:47 [ScnDense] Depth-map for image  29 estimated using  5 images: 931x1241 (640ms)
+15:48:47 [ScnDense] Reference image  40 paired with 5 views
+15:48:48 [ScnDense] Depth-map for image  35 estimated using  5 images: 939x1252 (689ms)
+15:48:48 [ScnDense] Reference image  16 paired with 5 views
+15:48:48 [ScnDense] Depth-map for image  41 estimated using  5 images: 896x1195 (625ms)
+15:48:48 [ScnDense] Reference image  71 paired with 5 views
+15:48:49 [ScnDense] Depth-map for image  17 estimated using  5 images: 958x1277 (670ms)
+15:48:49 [ScnDense] Reference image  53 paired with 5 views
+15:48:50 [ScnDense] Depth-map for image  72 estimated using  5 images: 932x1243 (647ms)
+15:48:50 [ScnDense] Reference image  59 paired with 5 views
+15:48:50 [ScnDense] Depth-map for image  54 estimated using  5 images: 907x1209 (614ms)
+15:48:50 [ScnDense] Reference image  23 paired with 5 views
+15:48:51 [ScnDense] Depth-map for image  60 estimated using  5 images: 922x1229 (648ms)
+15:48:51 [ScnDense] Reference image  65 paired with 5 views
+15:48:52 [ScnDense] Depth-map for image  24 estimated using  5 images: 943x1257 (763ms)
+15:48:52 [ScnDense] Reference image   2 paired with 5 views
+15:48:53 [ScnDense] Depth-map for image  66 estimated using  5 images: 929x1238 (685ms)
+15:48:53 [ScnDense] Reference image  35 paired with 5 views
+15:48:53 [ScnDense] Depth-map for image   3 estimated using  5 images: 938x1250 (731ms)
+15:48:53 [ScnDense] Reference image  47 paired with 5 views
+15:48:54 [ScnDense] Depth-map for image  36 estimated using  5 images: 940x1254 (648ms)
+15:48:54 [ScnDense] Reference image   9 paired with 5 views
+15:48:55 [ScnDense] Depth-map for image  48 estimated using  5 images: 906x1208 (674ms)
+15:48:55 [ScnDense] Reference image  41 paired with 5 views
+15:48:55 [ScnDense] Depth-map for image  10 estimated using  5 images: 931x1241 (712ms)
+15:48:55 [ScnDense] Reference image  29 paired with 5 views
+15:48:56 [ScnDense] Depth-map for image  42 estimated using  5 images: 898x1197 (615ms)
+15:48:56 [ScnDense] Reference image  17 paired with 5 views
+15:48:57 [ScnDense] Depth-map for image  30 estimated using  5 images: 942x1255 (668ms)
+15:48:57 [ScnDense] Reference image  54 paired with 5 views
+15:48:57 [ScnDense] Depth-map for image  18 estimated using  5 images: 946x1261 (692ms)
+15:48:58 [ScnDense] Reference image  66 paired with 5 views
+15:48:58 [ScnDense] Depth-map for image  55 estimated using  5 images: 915x1219 (655ms)
+15:48:58 [ScnDense] Reference image  24 paired with 5 views
+15:48:59 [ScnDense] Depth-map for image  67 estimated using  5 images: 905x1207 (672ms)
+15:48:59 [ScnDense] Reference image  10 paired with 5 views
+15:49:00 [ScnDense] Depth-map for image  25 estimated using  5 images: 945x1260 (699ms)
+15:49:00 [ScnDense] Reference image  60 paired with 5 views
+15:49:00 [ScnDense] Depth-map for image  11 estimated using  5 images: 932x1243 (607ms)
+15:49:00 [ScnDense] Reference image  36 paired with 5 views
+15:49:01 [ScnDense] Depth-map for image  61 estimated using  5 images: 944x1258 (687ms)
+15:49:01 [ScnDense] Reference image  72 paired with 5 views
+15:49:02 [ScnDense] Depth-map for image  37 estimated using  5 images: 921x1228 (677ms)
+15:49:02 [ScnDense] Reference image  42 paired with 5 views
+15:49:02 [ScnDense] Depth-map for image  73 estimated using  5 images: 944x1259 (636ms)
+15:49:02 [ScnDense] Reference image   3 paired with 5 views
+15:49:03 [ScnDense] Depth-map for image  43 estimated using  5 images: 951x1268 (671ms)
+15:49:03 [ScnDense] Reference image  18 paired with 5 views
+15:49:04 [ScnDense] Depth-map for image   4 estimated using  5 images: 942x1256 (720ms)
+15:49:04 [ScnDense] Reference image  48 paired with 5 views
+15:49:04 [ScnDense] Depth-map for image  19 estimated using  5 images: 950x1266 (680ms)
+15:49:04 [ScnDense] Reference image  30 paired with 5 views
+15:49:05 [ScnDense] Depth-map for image  49 estimated using  5 images: 903x1204 (613ms)
+15:49:05 [ScnDense] Reference image  55 paired with 5 views
+15:49:06 [ScnDense] Depth-map for image  31 estimated using  5 images: 934x1246 (666ms)
+15:49:06 [ScnDense] Reference image  67 paired with 5 views
+15:49:06 [ScnDense] Depth-map for image  56 estimated using  5 images: 921x1227 (632ms)
+15:49:06 [ScnDense] Reference image  37 paired with 5 views
+15:49:07 [ScnDense] Depth-map for image  68 estimated using  5 images: 916x1221 (618ms)
+15:49:07 [ScnDense] Reference image  25 paired with 5 views
+15:49:08 [ScnDense] Depth-map for image  38 estimated using  5 images: 897x1196 (631ms)
+15:49:08 [ScnDense] Reference image  73 paired with 5 views
+15:49:08 [ScnDense] Depth-map for image  26 estimated using  5 images: 936x1248 (540ms)
+15:49:08 [ScnDense] Reference image  43 paired with 5 views
+15:49:09 [ScnDense] Depth-map for image  74 estimated using  5 images: 949x1265 (715ms)
+15:49:09 [ScnDense] Reference image  11 paired with 5 views
+15:49:10 [ScnDense] Depth-map for image  44 estimated using  5 images: 899x1198 (577ms)
+15:49:10 [ScnDense] Reference image   4 paired with 5 views
+15:49:10 [ScnDense] Depth-map for image  12 estimated using  5 images: 938x1251 (616ms)
+15:49:10 [ScnDense] Reference image  19 paired with 5 views
+15:49:11 [ScnDense] Depth-map for image   5 estimated using  5 images: 928x1237 (642ms)
+15:49:11 [ScnDense] Reference image  61 paired with 5 views
+15:49:12 [ScnDense] Depth-map for image  20 estimated using  5 images: 941x1254 (664ms)
+15:49:12 [ScnDense] Reference image  49 paired with 5 views
+15:49:12 [ScnDense] Depth-map for image  62 estimated using  5 images: 917x1222 (622ms)
+15:49:12 [ScnDense] Reference image  31 paired with 5 views
+15:49:13 [ScnDense] Depth-map for image  50 estimated using  5 images: 903x1204 (688ms)
+15:49:13 [ScnDense] Reference image  56 paired with 5 views
+15:49:14 [ScnDense] Depth-map for image  32 estimated using  5 images: 943x1257 (653ms)
+15:49:14 [ScnDense] Reference image  68 paired with 5 views
+15:49:14 [ScnDense] Depth-map for image  57 estimated using  5 images: 937x1249 (659ms)
+15:49:14 [ScnDense] Reference image  38 paired with 5 views
+15:49:15 [ScnDense] Depth-map for image  69 estimated using  5 images: 936x1247 (697ms)
+15:49:15 [ScnDense] Reference image  44 paired with 5 views
+15:49:16 [ScnDense] Depth-map for image  39 estimated using  5 images: 909x1212 (671ms)
+15:49:16 [ScnDense] Reference image  50 paired with 5 views
+15:49:16 [ScnDense] Depth-map for image  45 estimated using  5 images: 891x1188 (594ms)
+15:49:16 [ScnDense] Reference image  12 paired with 5 views
+15:49:17 [ScnDense] Depth-map for image  51 estimated using  5 images: 922x1229 (652ms)
+15:49:17 [ScnDense] Reference image  74 paired with 5 views
+15:49:18 [ScnDense] Depth-map for image  13 estimated using  5 images: 945x1260 (681ms)
+15:49:18 [ScnDense] Reference image  20 paired with 5 views
+15:49:18 [ScnDense] Depth-map for image  75 estimated using  5 images: 931x1241 (653ms)
+15:49:18 [ScnDense] Reference image  32 paired with 5 views
+15:49:19 [ScnDense] Depth-map for image  21 estimated using  5 images: 952x1270 (665ms)
+15:49:19 [ScnDense] Reference image  26 paired with 5 views
+15:49:20 [ScnDense] Depth-map for image  33 estimated using  5 images: 934x1245 (620ms)
+15:49:20 [ScnDense] Reference image   5 paired with 5 views
+15:49:20 [ScnDense] Depth-map for image  27 estimated using  5 images: 944x1259 (661ms)
+15:49:20 [ScnDense] Reference image  62 paired with 5 views
+15:49:21 [ScnDense] Depth-map for image   6 estimated using  5 images: 923x1231 (645ms)
+15:49:21 [ScnDense] Reference image  13 paired with 5 views
+15:49:22 [ScnDense] Depth-map for image  63 estimated using  5 images: 926x1235 (654ms)
+15:49:22 [ScnDense] Reference image   6 paired with 5 views
+15:49:22 [ScnDense] Depth-map for image  14 estimated using  5 images: 939x1252 (636ms)
+15:49:23 [ScnDense] Depth-map for image   7 estimated using  5 images: 935x1246 (658ms)
+15:49:23 [ScnDense] Reference image   7 paired with 5 views
+15:49:24 [ScnDense] Reference image   0 paired with 5 views
+15:49:24 [ScnDense] Depth-map for image   8 estimated using  5 images: 916x1222 (615ms)
+15:49:24 [ScnDense] Reference image  14 paired with 5 views
+15:49:25 [ScnDense] Depth-map for image   1 estimated using  5 images: 932x1243 (681ms)
+15:49:25 [ScnDense] Reference image  21 paired with 5 views
+15:49:26 [ScnDense] Depth-map for image  15 estimated using  5 images: 950x1267 (749ms)
+15:49:26 [ScnDense] Reference image  27 paired with 5 views
+15:49:26 [ScnDense] Depth-map for image  22 estimated using  5 images: 945x1260 (714ms)
+15:49:26 [ScnDense] Reference image  33 paired with 5 views
+15:49:27 [ScnDense] Depth-map for image  28 estimated using  5 images: 946x1262 (766ms)
+15:49:27 [ScnDense] Reference image  39 paired with 5 views
+15:49:28 [ScnDense] Depth-map for image  34 estimated using  5 images: 926x1235 (680ms)
+15:49:28 [ScnDense] Reference image  45 paired with 5 views
+15:49:29 [ScnDense] Depth-map for image  40 estimated using  5 images: 924x1232 (688ms)
+15:49:29 [ScnDense] Reference image  51 paired with 5 views
+15:49:29 [ScnDense] Depth-map for image  46 estimated using  5 images: 900x1200 (569ms)
+15:49:30 [ScnDense] Reference image  57 paired with 5 views
+15:49:30 [ScnDense] Depth-map for image  52 estimated using  5 images: 911x1214 (690ms)
+15:49:30 [ScnDense] Reference image  63 paired with 5 views
+15:49:31 [ScnDense] Depth-map for image  58 estimated using  5 images: 908x1210 (649ms)
+15:49:31 [ScnDense] Reference image  69 paired with 5 views
+15:49:32 [ScnDense] Depth-map for image  64 estimated using  5 images: 917x1222 (654ms)
+15:49:32 [ScnDense] Reference image  15 paired with 5 views
+15:49:32 [ScnDense] Depth-map for image  70 estimated using  5 images: 921x1227 (628ms)
+15:49:32 [ScnDense] Reference image  70 paired with 5 views
+15:49:33 [ScnDense] Depth-map for image  16 estimated using  5 images: 928x1238 (630ms)
+15:49:33 [ScnDense] Reference image  52 paired with 5 views
+15:49:34 [ScnDense] Depth-map for image  71 estimated using  5 images: 924x1231 (640ms)
+15:49:34 [ScnDense] Reference image  22 paired with 5 views
+15:49:34 [ScnDense] Depth-map for image  53 estimated using  5 images: 904x1205 (636ms)
+15:49:34 [ScnDense] Reference image  64 paired with 5 views
+15:49:35 [ScnDense] Depth-map for image  23 estimated using  5 images: 946x1261 (760ms)
+15:49:35 [ScnDense] Reference image  58 paired with 5 views
+15:49:36 [ScnDense] Depth-map for image  65 estimated using  5 images: 930x1239 (661ms)
+15:49:36 [ScnDense] Reference image   8 paired with 5 views
+15:49:36 [ScnDense] Depth-map for image  59 estimated using  5 images: 925x1233 (628ms)
+15:49:36 [ScnDense] Reference image  46 paired with 5 views
+15:49:37 [ScnDense] Depth-map for image   9 estimated using  5 images: 930x1240 (655ms)
+15:49:37 [ScnDense] Reference image   1 paired with 5 views
+15:49:38 [ScnDense] Depth-map for image  47 estimated using  5 images: 902x1202 (694ms)
+15:49:38 [ScnDense] Reference image  28 paired with 5 views
+15:49:38 [ScnDense] Depth-map for image   2 estimated using  5 images: 926x1235 (681ms)
+15:49:39 [ScnDense] Reference image  34 paired with 5 views
+15:49:39 [ScnDense] Depth-map for image  29 estimated using  5 images: 931x1241 (639ms)
+15:49:40 [ScnDense] Reference image  40 paired with 5 views
+15:49:40 [ScnDense] Depth-map for image  35 estimated using  5 images: 939x1252 (618ms)
+15:49:41 [ScnDense] Reference image  16 paired with 5 views
+15:49:42 [ScnDense] Depth-map for image  41 estimated using  5 images: 896x1195 (618ms)
+15:49:42 [ScnDense] Reference image  71 paired with 5 views
+15:49:43 [ScnDense] Depth-map for image  17 estimated using  5 images: 958x1277 (677ms)
+15:49:43 [ScnDense] Reference image  53 paired with 5 views
+15:49:43 [ScnDense] Depth-map for image  72 estimated using  5 images: 932x1243 (631ms)
+15:49:43 [ScnDense] Reference image  59 paired with 5 views
+15:49:44 [ScnDense] Depth-map for image  54 estimated using  5 images: 907x1209 (595ms)
+15:49:44 [ScnDense] Reference image  23 paired with 5 views
+15:49:45 [ScnDense] Depth-map for image  60 estimated using  5 images: 922x1229 (665ms)
+15:49:45 [ScnDense] Reference image  65 paired with 5 views
+15:49:45 [ScnDense] Depth-map for image  24 estimated using  5 images: 943x1257 (775ms)
+15:49:46 [ScnDense] Reference image   2 paired with 5 views
+15:49:46 [ScnDense] Depth-map for image  66 estimated using  5 images: 929x1238 (641ms)
+15:49:46 [ScnDense] Reference image  35 paired with 5 views
+15:49:47 [ScnDense] Depth-map for image   3 estimated using  5 images: 938x1250 (688ms)
+15:49:47 [ScnDense] Reference image  47 paired with 5 views
+15:49:47 [ScnDense] Depth-map for image  36 estimated using  5 images: 940x1254 (645ms)
+15:49:48 [ScnDense] Reference image   9 paired with 5 views
+15:49:48 [ScnDense] Depth-map for image  48 estimated using  5 images: 906x1208 (636ms)
+15:49:48 [ScnDense] Reference image  41 paired with 5 views
+15:49:49 [ScnDense] Depth-map for image  10 estimated using  5 images: 931x1241 (696ms)
+15:49:49 [ScnDense] Reference image  29 paired with 5 views
+15:49:50 [ScnDense] Depth-map for image  42 estimated using  5 images: 898x1197 (621ms)
+15:49:50 [ScnDense] Reference image  17 paired with 5 views
+15:49:50 [ScnDense] Depth-map for image  30 estimated using  5 images: 942x1255 (646ms)
+15:49:50 [ScnDense] Reference image  54 paired with 5 views
+15:49:51 [ScnDense] Depth-map for image  18 estimated using  5 images: 946x1261 (663ms)
+15:49:51 [ScnDense] Reference image  66 paired with 5 views
+15:49:52 [ScnDense] Depth-map for image  55 estimated using  5 images: 915x1219 (678ms)
+15:49:52 [ScnDense] Reference image  24 paired with 5 views
+15:49:52 [ScnDense] Depth-map for image  67 estimated using  5 images: 905x1207 (633ms)
+15:49:52 [ScnDense] Reference image  10 paired with 5 views
+15:49:53 [ScnDense] Depth-map for image  25 estimated using  5 images: 945x1260 (725ms)
+15:49:53 [ScnDense] Reference image  60 paired with 5 views
+15:49:54 [ScnDense] Depth-map for image  11 estimated using  5 images: 932x1243 (615ms)
+15:49:54 [ScnDense] Reference image  36 paired with 5 views
+15:49:54 [ScnDense] Depth-map for image  61 estimated using  5 images: 944x1258 (671ms)
+15:49:54 [ScnDense] Reference image  72 paired with 5 views
+15:49:55 [ScnDense] Depth-map for image  37 estimated using  5 images: 921x1228 (680ms)
+15:49:55 [ScnDense] Reference image  42 paired with 5 views
+15:49:56 [ScnDense] Depth-map for image  73 estimated using  5 images: 944x1259 (716ms)
+15:49:56 [ScnDense] Reference image   3 paired with 5 views
+15:49:56 [ScnDense] Depth-map for image  43 estimated using  5 images: 951x1268 (622ms)
+15:49:56 [ScnDense] Reference image  18 paired with 5 views
+15:49:57 [ScnDense] Depth-map for image   4 estimated using  5 images: 942x1256 (674ms)
+15:49:57 [ScnDense] Reference image  48 paired with 5 views
+15:49:58 [ScnDense] Depth-map for image  19 estimated using  5 images: 950x1266 (675ms)
+15:49:58 [ScnDense] Reference image  30 paired with 5 views
+15:49:58 [ScnDense] Depth-map for image  49 estimated using  5 images: 903x1204 (622ms)
+15:49:59 [ScnDense] Reference image  55 paired with 5 views
+15:49:59 [ScnDense] Depth-map for image  31 estimated using  5 images: 934x1246 (636ms)
+15:49:59 [ScnDense] Reference image  67 paired with 5 views
+15:50:00 [ScnDense] Depth-map for image  56 estimated using  5 images: 921x1227 (658ms)
+15:50:00 [ScnDense] Reference image  37 paired with 5 views
+15:50:00 [ScnDense] Depth-map for image  68 estimated using  5 images: 916x1221 (601ms)
+15:50:01 [ScnDense] Reference image  25 paired with 5 views
+15:50:01 [ScnDense] Depth-map for image  38 estimated using  5 images: 897x1196 (658ms)
+15:50:01 [ScnDense] Reference image  73 paired with 5 views
+15:50:02 [ScnDense] Depth-map for image  26 estimated using  5 images: 936x1248 (572ms)
+15:50:02 [ScnDense] Reference image  43 paired with 5 views
+15:50:02 [ScnDense] Depth-map for image  74 estimated using  5 images: 949x1265 (727ms)
+15:50:03 [ScnDense] Reference image  11 paired with 5 views
+15:50:03 [ScnDense] Depth-map for image  44 estimated using  5 images: 899x1198 (587ms)
+15:50:03 [ScnDense] Reference image   4 paired with 5 views
+15:50:04 [ScnDense] Depth-map for image  12 estimated using  5 images: 938x1251 (612ms)
+15:50:04 [ScnDense] Reference image  19 paired with 5 views
+15:50:04 [ScnDense] Depth-map for image   5 estimated using  5 images: 928x1237 (619ms)
+15:50:04 [ScnDense] Reference image  61 paired with 5 views
+15:50:05 [ScnDense] Depth-map for image  20 estimated using  5 images: 941x1254 (683ms)
+15:50:05 [ScnDense] Reference image  49 paired with 5 views
+15:50:06 [ScnDense] Depth-map for image  62 estimated using  5 images: 917x1222 (658ms)
+15:50:06 [ScnDense] Reference image  31 paired with 5 views
+15:50:06 [ScnDense] Depth-map for image  50 estimated using  5 images: 903x1204 (671ms)
+15:50:07 [ScnDense] Reference image  56 paired with 5 views
+15:50:07 [ScnDense] Depth-map for image  32 estimated using  5 images: 943x1257 (640ms)
+15:50:07 [ScnDense] Reference image  68 paired with 5 views
+15:50:08 [ScnDense] Depth-map for image  57 estimated using  5 images: 937x1249 (673ms)
+15:50:08 [ScnDense] Reference image  38 paired with 5 views
+15:50:08 [ScnDense] Depth-map for image  69 estimated using  5 images: 936x1247 (655ms)
+15:50:09 [ScnDense] Reference image  44 paired with 5 views
+15:50:09 [ScnDense] Depth-map for image  39 estimated using  5 images: 909x1212 (630ms)
+15:50:09 [ScnDense] Reference image  50 paired with 5 views
+15:50:10 [ScnDense] Depth-map for image  45 estimated using  5 images: 891x1188 (599ms)
+15:50:10 [ScnDense] Reference image  12 paired with 5 views
+15:50:10 [ScnDense] Depth-map for image  51 estimated using  5 images: 922x1229 (678ms)
+15:50:11 [ScnDense] Reference image  74 paired with 5 views
+15:50:11 [ScnDense] Depth-map for image  13 estimated using  5 images: 945x1260 (665ms)
+15:50:11 [ScnDense] Reference image  20 paired with 5 views
+15:50:12 [ScnDense] Depth-map for image  75 estimated using  5 images: 931x1241 (674ms)
+15:50:12 [ScnDense] Reference image  32 paired with 5 views
+15:50:13 [ScnDense] Depth-map for image  21 estimated using  5 images: 952x1270 (670ms)
+15:50:13 [ScnDense] Reference image  26 paired with 5 views
+15:50:13 [ScnDense] Depth-map for image  33 estimated using  5 images: 934x1245 (591ms)
+15:50:13 [ScnDense] Reference image   5 paired with 5 views
+15:50:14 [ScnDense] Depth-map for image  27 estimated using  5 images: 944x1259 (681ms)
+15:50:14 [ScnDense] Reference image  62 paired with 5 views
+15:50:15 [ScnDense] Depth-map for image   6 estimated using  5 images: 923x1231 (654ms)
+15:50:15 [ScnDense] Reference image  13 paired with 5 views
+15:50:15 [ScnDense] Depth-map for image  63 estimated using  5 images: 926x1235 (697ms)
+15:50:15 [ScnDense] Reference image   6 paired with 5 views
+15:50:16 [ScnDense] Depth-map for image  14 estimated using  5 images: 939x1252 (667ms)
+15:50:17 [ScnDense] Depth-map for image   7 estimated using  5 images: 935x1246 (660ms)
+15:50:30 [ScnDense] Depth-maps dense fused and filtered: 75 depth-maps, 9880701 depths, 733469 points (7%%), 11.08 hits in 47.19 cached (13s160ms)
+15:50:30 [ScnDense] Point-cloud trimmed to ROI: 10413 points removed (50ms)
+15:50:30 [App     ] Densifying point-cloud completed: 723056 points (5m19s211ms)
+15:50:31 [PointCld] Point-cloud 'scene_dense.ply' saved: 723056 points (740ms)
+15:50:31 [Scene   ] Scene saved in interface format to 'scene_dense.mvs' (16ms):
+	75 images (75 calibrated)
+	11581 points, 0 vertices, 0 faces
+15:50:31 [App     ] MEMORYINFO: {
+15:50:31 [App     ] 	PageFaultCount 19656614
+15:50:31 [App     ] 	PeakWorkingSetSize 2.01GB
+15:50:31 [App     ] 	WorkingSetSize 21.54MB
+15:50:31 [App     ] 	QuotaPeakPagedPoolUsage 436.23KB
+15:50:31 [App     ] 	QuotaPagedPoolUsage 170.97KB
+15:50:31 [App     ] 	QuotaPeakNonPagedPoolUsage 75.84KB
+15:50:31 [App     ] 	QuotaNonPagedPoolUsage 35.20KB
+15:50:31 [App     ] 	PagefileUsage 11.07MB
+15:50:31 [App     ] 	PeakPagefileUsage 2.02GB
+15:50:31 [App     ] } ENDINFO

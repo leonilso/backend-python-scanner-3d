@@ -1,0 +1,102 @@
+16:35:28 [App     ] OpenMVS x64 v2.4.0
+16:35:28 [App     ] Build date: Jan 20 2026, 00:13:37
+16:35:28 [App     ] CPU: AMD Ryzen 5 PRO 4650GE with Radeon Graphics (12 cores)
+16:35:28 [App     ] RAM: 15.38GB Physical Memory 128.00TB Virtual Memory
+16:35:28 [App     ] OS: Windows 11+ x64
+16:35:28 [App     ] Disk: 28.71GB (237.53GB) space
+16:35:28 [App     ] SSE & AVX compatible CPU & OS detected
+16:35:28 [App     ] Command line: TextureMesh -i C:\Users\leonilso.wrublak\Documents\scanner-3d\backend-python\openmvs\scene_dense.mvs -m C:\Users\leonilso.wrublak\Documents\scanner-3d\backend-python\openmvs\scene_dense_mesh_refine.ply -o C:\Users\leonilso.wrublak\Documents\scanner-3d\backend-python\openmvs\scene_dense_mesh_refine_texture.obj --resolution-level 0 --min-resolution 640 --outlier-threshold 0.03 --global-seam-leveling 0 --local-seam-leveling 0 --max-texture-size 8192 --export-type obj -w C:\Users\leonilso.wrublak\Documents\scanner-3d\backend-python\openmvs
+16:35:28 [Scene   ] Camera model loaded: platform 0; camera  0; f 0.788x0.788; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 1; camera  0; f 0.783x0.783; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 2; camera  0; f 0.790x0.790; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 3; camera  0; f 0.797x0.797; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 4; camera  0; f 0.786x0.786; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 5; camera  0; f 0.798x0.798; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 6; camera  0; f 0.794x0.794; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 7; camera  0; f 0.786x0.786; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 8; camera  0; f 0.798x0.798; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 9; camera  0; f 0.797x0.797; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 10; camera  0; f 0.780x0.780; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 11; camera  0; f 0.768x0.768; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 12; camera  0; f 0.793x0.793; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 13; camera  0; f 0.776x0.776; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 14; camera  0; f 0.792x0.792; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 15; camera  0; f 0.771x0.771; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 16; camera  0; f 0.774x0.774; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 17; camera  0; f 0.772x0.772; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 18; camera  0; f 0.777x0.777; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 19; camera  0; f 0.769x0.769; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 20; camera  0; f 0.773x0.773; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 21; camera  0; f 0.770x0.770; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 22; camera  0; f 0.784x0.784; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 23; camera  0; f 0.779x0.779; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 24; camera  0; f 0.778x0.778; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 25; camera  0; f 0.772x0.772; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 26; camera  0; f 0.779x0.779; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 27; camera  0; f 0.773x0.773; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 28; camera  0; f 0.789x0.789; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 29; camera  0; f 0.774x0.774; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 30; camera  0; f 0.778x0.778; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 31; camera  0; f 0.790x0.790; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 32; camera  0; f 0.803x0.803; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 33; camera  0; f 0.792x0.792; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 34; camera  0; f 0.792x0.792; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 35; camera  0; f 0.814x0.814; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 36; camera  0; f 0.865x0.865; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 37; camera  0; f 0.856x0.856; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 38; camera  0; f 0.844x0.844; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 39; camera  0; f 0.852x0.852; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 40; camera  0; f 0.787x0.787; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 41; camera  0; f 0.857x0.857; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 42; camera  0; f 0.843x0.843; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 43; camera  0; f 0.847x0.847; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 44; camera  0; f 0.848x0.848; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 45; camera  0; f 0.808x0.808; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 46; camera  0; f 0.845x0.845; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 47; camera  0; f 0.829x0.829; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 48; camera  0; f 0.857x0.857; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 49; camera  0; f 0.831x0.831; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 50; camera  0; f 0.843x0.843; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 51; camera  0; f 0.800x0.800; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 52; camera  0; f 0.839x0.839; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 53; camera  0; f 0.843x0.843; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 54; camera  0; f 0.844x0.844; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 55; camera  0; f 0.824x0.824; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 56; camera  0; f 0.798x0.798; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 57; camera  0; f 0.850x0.850; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 58; camera  0; f 0.811x0.811; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 59; camera  0; f 0.784x0.784; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 60; camera  0; f 0.799x0.799; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 61; camera  0; f 0.803x0.803; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 62; camera  0; f 0.787x0.787; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 63; camera  0; f 0.793x0.793; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 64; camera  0; f 0.803x0.803; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 65; camera  0; f 0.796x0.796; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 66; camera  0; f 0.786x0.786; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 67; camera  0; f 0.792x0.792; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 68; camera  0; f 0.816x0.816; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 69; camera  0; f 0.821x0.821; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 70; camera  0; f 0.819x0.819; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 71; camera  0; f 0.806x0.806; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 72; camera  0; f 0.808x0.808; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 73; camera  0; f 0.796x0.796; poses 1
+16:35:28 [Scene   ] Camera model loaded: platform 74; camera  0; f 0.794x0.794; poses 1
+16:35:28 [Scene   ] Scene loaded in interface format from 'scene_dense.mvs' (137ms):
+	75 images (75 calibrated) with a total of 82.06 MPixels (1.09 MPixels/image)
+	11581 points, 0 vertices, 0 faces
+16:35:28 [Mesh    ] Mesh 'scene_dense_mesh_refine.ply' loaded: 23104 vertices, 45930 faces (6ms)
+16:35:53 [ScnTextr] Assigning the best view to each face completed: 45930 faces, 442 patches (25s37ms)
+16:35:53 [ScnTextr] Generating texture atlas and image completed: 409 patches, 4096 image size, 1 textures (66ms)
+16:35:53 [App     ] Mesh texturing completed: 23104 vertices, 45930 faces (25s109ms)
+16:35:54 [Mesh    ] Mesh 'scene_dense_mesh_refine_texture.obj' saved: 23104 vertices, 45930 faces (442ms)
+16:35:54 [App     ] MEMORYINFO: {
+16:35:54 [App     ] 	PageFaultCount 2252651
+16:35:54 [App     ] 	PeakWorkingSetSize 2.04GB
+16:35:54 [App     ] 	WorkingSetSize 20.91MB
+16:35:54 [App     ] 	QuotaPeakPagedPoolUsage 169.20KB
+16:35:54 [App     ] 	QuotaPagedPoolUsage 163.13KB
+16:35:54 [App     ] 	QuotaPeakNonPagedPoolUsage 52.47KB
+16:35:54 [App     ] 	QuotaNonPagedPoolUsage 34.41KB
+16:35:54 [App     ] 	PagefileUsage 10.87MB
+16:35:54 [App     ] 	PeakPagefileUsage 2.06GB
+16:35:54 [App     ] } ENDINFO

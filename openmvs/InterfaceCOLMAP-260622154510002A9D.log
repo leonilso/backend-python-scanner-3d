@@ -1,0 +1,25 @@
+15:45:10 [App     ] OpenMVS x64 v2.4.0
+15:45:10 [App     ] Build date: Jan 20 2026, 00:13:37
+15:45:10 [App     ] CPU: AMD Ryzen 5 PRO 4650GE with Radeon Graphics (12 cores)
+15:45:10 [App     ] RAM: 15.38GB Physical Memory 128.00TB Virtual Memory
+15:45:10 [App     ] OS: Windows 11+ x64
+15:45:10 [App     ] Disk: 31.05GB (237.53GB) space
+15:45:10 [App     ] SSE & AVX compatible CPU & OS detected
+15:45:10 [App     ] Command line: InterfaceCOLMAP -i C:\Users\leonilso.wrublak\Documents\scanner-3d\backend-python\colmap\dense -o C:\Users\leonilso.wrublak\Documents\scanner-3d\backend-python\openmvs\scene.mvs --image-folder C:\Users\leonilso.wrublak\Documents\scanner-3d\backend-python\colmap\dense\images -w C:\Users\leonilso.wrublak\Documents\scanner-3d\backend-python\openmvs
+15:45:10 [App     ] Reading cameras: C:/Users/leonilso.wrublak/Documents/scanner-3d/backend-python/colmap/dense/sparse/cameras.bin
+15:45:10 [App     ] Reading images: C:/Users/leonilso.wrublak/Documents/scanner-3d/backend-python/colmap/dense/sparse/images.bin
+15:45:10 [App     ] Reading points: C:/Users/leonilso.wrublak/Documents/scanner-3d/backend-python/colmap/dense/sparse/points3D.bin
+15:45:10 [App     ] Reading patch-match configuration: C:/Users/leonilso.wrublak/Documents/scanner-3d/backend-python/colmap/dense/stereo/patch-match.cfg
+15:45:10 [App     ] Reading depth-maps/normal-maps: C:/Users/leonilso.wrublak/Documents/scanner-3d/backend-python/colmap/dense/stereo/depth_maps/ and C:/Users/leonilso.wrublak/Documents/scanner-3d/backend-python/colmap/dense/stereo/normal_maps/
+15:45:10 [App     ] Exported data: 75 images, 11581 points (104ms)
+15:45:10 [App     ] MEMORYINFO: {
+15:45:10 [App     ] 	PageFaultCount 4830
+15:45:10 [App     ] 	PeakWorkingSetSize 16.05MB
+15:45:10 [App     ] 	WorkingSetSize 12.56MB
+15:45:10 [App     ] 	QuotaPeakPagedPoolUsage 146.78KB
+15:45:10 [App     ] 	QuotaPagedPoolUsage 137.70KB
+15:45:10 [App     ] 	QuotaPeakNonPagedPoolUsage 24.71KB
+15:45:10 [App     ] 	QuotaNonPagedPoolUsage 24.45KB
+15:45:10 [App     ] 	PagefileUsage 3.82MB
+15:45:10 [App     ] 	PeakPagefileUsage 7.16MB
+15:45:10 [App     ] } ENDINFO

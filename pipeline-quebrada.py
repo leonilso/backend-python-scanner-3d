@@ -19,7 +19,7 @@ DENSIFY_POINT_CLOUD = r"C:\\Users\\leonilso.wrublak\\Documents\\OpenMVS_Windows_
 
 BLENDER = r"C:\\Program Files\\Blender Foundation\\Blender 5.1\\blender.exe"
 
-IMAGES_DIR = PROJECT_DIR / "uploads" / "sessions" / "scan_1782123838887"
+IMAGES_DIR = PROJECT_DIR / "uploads" / "sessions" / "scan_reenvio"
 COLMAP_DIR = PROJECT_DIR / "colmap"
 OPENMVS_DIR = PROJECT_DIR / "openmvs"
 OUTPUT_DIR = PROJECT_DIR / "output"
@@ -47,7 +47,6 @@ def run(cmd):
 # ETAPA 1 - COLMAP
 # ==================================================
 
-
 # ==================================================
 # ETAPA 2 - OPENMVS
 # ==================================================
@@ -57,46 +56,29 @@ def run_openmvs():
     dense_dir = COLMAP_DIR / "dense"
     images_dir = dense_dir / "images"
 
-    print("\n[5/5] OpenMVS - Interface COLMAP")
-    run(
-        f'"{INTERFACE_COLMAP}" '
-        f'-i "{dense_dir}" '
-        f'-o "{OPENMVS_DIR / "scene.mvs"}" '
-        f'--image-folder "{images_dir}" '
-        f'-w "{OPENMVS_DIR}"'          # <-- working folder explícito
-    )
+    print("\n[9/9] OpenMVS - Texture Mesh")
 
-    print("\nOpenMVS - Dense Point Cloud")
-    run(
-        f'"{DENSIFY_POINT_CLOUD}" '
-        f'"{OPENMVS_DIR / "scene.mvs"}" '
-        f'-w "{OPENMVS_DIR}"'          # <-- idem em todos os passos
-    )
-
-    run(
-        f'"{RECONSTRUCT_MESH}" '
-        f'"{OPENMVS_DIR / "scene_dense.mvs"}" '
-        f'-o "{OPENMVS_DIR / "scene_dense_mesh.mvs"}" '
-        f'-w "{OPENMVS_DIR}"'
-    )
-
-
-    print("\n[8/8] OpenMVS - Texture Mesh")
     run(
         f'"{TEXTURE_MESH}" '
-        f'"{OPENMVS_DIR / "scene_dense.mvs"}" '
-        f'--mesh-file "{OPENMVS_DIR / "scene_dense_mesh.ply"}" '
-        f'--export-type obj '   # <-- gera .obj + .mtl + .png
+        f'-i "{OPENMVS_DIR / "scene_dense.mvs"}" '
+        f'-m "{OPENMVS_DIR / "scene_dense_mesh_refine.ply"}" '
+        f'-o "{OPENMVS_DIR / "scene_dense_mesh_refine_texture.obj"}" '
+        f'--resolution-level 0 '
+        f'--min-resolution 640 '
+        f'--outlier-threshold 0.03 '
+        f'--global-seam-leveling 0 '
+        f'--local-seam-leveling 0 '
+        f'--max-texture-size 8192 '
+        f'--export-type obj '
         f'-w "{OPENMVS_DIR}"'
     )
-
 # ==================================================
 # ETAPA 3 - BLENDER
 # ==================================================
 
 def create_blend():
 
-    obj_file = OPENMVS_DIR / "scene_dense_texture.obj"
+    obj_file = OPENMVS_DIR / "scene_dense_mesh_refine_texture.obj"
 
     if not obj_file.exists():
         raise RuntimeError(f"OBJ não encontrado:\n{obj_file}")
@@ -114,6 +96,7 @@ bpy.ops.wm.save_as_mainfile(filepath=r"{OUTPUT_DIR / 'modelo.blend'}")
 ''')
 
     run(f'"{BLENDER}" --background --python "{blender_script}"')
+
 # ==================================================
 # MAIN
 # ==================================================
@@ -127,7 +110,6 @@ if __name__ == "__main__":
 
     print("\nINICIANDO PIPELINE DE FOTOGRAMETRIA\n")
 
-    run_openmvs()
     create_blend()
 
     print("\nPROCESSO CONCLUÍDO\n")

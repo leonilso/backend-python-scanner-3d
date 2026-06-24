@@ -1,0 +1,20 @@
+16:11:55 [App     ] OpenMVS x64 v2.4.0
+16:11:55 [App     ] Build date: Jan 20 2026, 00:13:37
+16:11:55 [App     ] CPU: AMD Ryzen 5 PRO 4650GE with Radeon Graphics (12 cores)
+16:11:55 [App     ] RAM: 15.38GB Physical Memory 128.00TB Virtual Memory
+16:11:55 [App     ] OS: Windows 11+ x64
+16:11:55 [App     ] Disk: 29.43GB (237.53GB) space
+16:11:55 [App     ] SSE & AVX compatible CPU & OS detected
+16:11:55 [App     ] Command line: RefineMesh C:\Users\leonilso.wrublak\Documents\scanner-3d\backend-python\openmvs\scene_dense_mesh.mvs -o C:\Users\leonilso.wrublak\Documents\scanner-3d\backend-python\openmvs\scene_dense_mesh_refine.mvs -w C:\Users\leonilso.wrublak\Documents\scanner-3d\backend-python\openmvs
+16:11:55 [Scene   ] error: unable to open file 'C:/Users/leonilso.wrublak/Documents/scanner-3d/backend-python/openmvs/scene_dense_mesh.mvs'
+16:11:55 [App     ] MEMORYINFO: {
+16:11:55 [App     ] 	PageFaultCount 4278
+16:11:55 [App     ] 	PeakWorkingSetSize 14.01MB
+16:11:55 [App     ] 	WorkingSetSize 14.01MB
+16:11:55 [App     ] 	QuotaPeakPagedPoolUsage 168.95KB
+16:11:55 [App     ] 	QuotaPagedPoolUsage 161.32KB
+16:11:55 [App     ] 	QuotaPeakNonPagedPoolUsage 28.69KB
+16:11:55 [App     ] 	QuotaNonPagedPoolUsage 28.56KB
+16:11:55 [App     ] 	PagefileUsage 4.62MB
+16:11:55 [App     ] 	PeakPagefileUsage 4.62MB
+16:11:55 [App     ] } ENDINFO

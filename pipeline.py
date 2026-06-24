@@ -19,7 +19,7 @@ DENSIFY_POINT_CLOUD = r"C:\\Users\\leonilso.wrublak\\Documents\\OpenMVS_Windows_
 
 BLENDER = r"C:\\Program Files\\Blender Foundation\\Blender 5.1\\blender.exe"
 
-IMAGES_DIR = PROJECT_DIR / "uploads" / "sessions" / "scan_1782123838887"
+IMAGES_DIR = PROJECT_DIR / "uploads" / "sessions" / "scan_reenvio"
 COLMAP_DIR = PROJECT_DIR / "colmap"
 OPENMVS_DIR = PROJECT_DIR / "openmvs"
 OUTPUT_DIR = PROJECT_DIR / "output"
@@ -62,7 +62,9 @@ def run_colmap():
         f'--database_path "{database}" '
         f'--image_path "{IMAGES_DIR}" '
         f'--FeatureExtraction.use_gpu 0 '
-        f'--SiftExtraction.max_num_features 2048'
+        f'--SiftExtraction.max_num_features 8192 '      # era 2048
+        f'--SiftExtraction.estimate_affine_shape 1 '    # mais robusto
+        f'--SiftExtraction.domain_size_pooling 1'       # mais robusto
     )
 
     print("\n[2/8] Feature Matching")
@@ -124,23 +126,45 @@ def run_openmvs():
         f'-w "{OPENMVS_DIR}"'          # <-- idem em todos os passos
     )
 
+    print("\n[7/9] OpenMVS - Reconstruct Mesh")
+
     run(
         f'"{RECONSTRUCT_MESH}" '
-        f'"{OPENMVS_DIR / "scene_dense.mvs"}" '
-        f'-o "{OPENMVS_DIR / "scene_dense_mesh.mvs"}" '
+        f'-i "{OPENMVS_DIR / "scene_dense.mvs"}" '
+        f'-o "{OPENMVS_DIR / "scene_dense_mesh.ply"}" '
         f'-w "{OPENMVS_DIR}"'
     )
 
+    print("\n[8/9] OpenMVS - Refine Mesh")
 
-    print("\n[8/8] OpenMVS - Texture Mesh")
+    run(
+        f'"{REFINE_MESH}" '
+        f'-i "{OPENMVS_DIR / "scene_dense.mvs"}" '
+        f'-m "{OPENMVS_DIR / "scene_dense_mesh.ply"}" '
+        f'-o "{OPENMVS_DIR / "scene_dense_mesh_refine.ply"}" '
+        f'--resolution-level 1 '
+        f'--max-views 8 '
+        f'--scales 3 '
+        f'--max-face-area 16 '
+        f'-w "{OPENMVS_DIR}"'
+    )
+
+    print("\n[9/9] OpenMVS - Texture Mesh")
+
     run(
         f'"{TEXTURE_MESH}" '
-        f'"{OPENMVS_DIR / "scene_dense.mvs"}" '
-        f'--mesh-file "{OPENMVS_DIR / "scene_dense_mesh.ply"}" '
-        f'--export-type obj '   # <-- gera .obj + .mtl + .png
+        f'-i "{OPENMVS_DIR / "scene_dense.mvs"}" '
+        f'-m "{OPENMVS_DIR / "scene_dense_mesh_refine.ply"}" '
+        f'-o "{OPENMVS_DIR / "scene_dense_mesh_refine_texture.obj"}" '
+        f'--resolution-level 0 '
+        f'--min-resolution 640 '
+        f'--outlier-threshold 0.03 '
+        f'--global-seam-leveling 1 '
+        f'--local-seam-leveling 1 '
+        f'--max-texture-size 8192 '
+        f'--export-type obj '
         f'-w "{OPENMVS_DIR}"'
     )
-
 # ==================================================
 # ETAPA 3 - BLENDER
 # ==================================================
