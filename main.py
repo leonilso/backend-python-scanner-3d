@@ -5,10 +5,15 @@ import os
 import uuid
 import math
 import shutil
+from photogrammetry import run_pipeline
+import threading
+from pydantic import BaseModel
 
 
 app = FastAPI()
 
+class FinishUploadRequest(BaseModel):
+    session_id: str
 
 BASE_FOLDER = "uploads/sessions"
 
@@ -139,10 +144,27 @@ async def upload_images(
     preview = os.path.join(BASE_FOLDER, f"preview_{session_id}.jpg")
     create_preview(all_images, preview)
 
+
     return {
         "session": session_id,
         "images": len(all_images),
         "preview": f"/preview/{session_id}"
+    }
+
+@app.post("/upload/finish")
+async def finish_upload(data: FinishUploadRequest):
+
+    session_id = data.session_id
+
+    threading.Thread(
+        target=run_pipeline,
+        args=(session_id,),
+        daemon=True
+    ).start()
+
+    return {
+        "status": "processing",
+        "session_id": session_id
     }
 
 
